@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Board — sticky tasks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="board-wrap">
+  <div class="board-header">
+    <h1 class="board-title">The Board</h1>
+    <span class="board-count" id="boardCount">0 open</span>
+  </div>
+
+  <div class="composer">
+    <div class="pin"></div>
+    <input type="text" id="taskInput" placeholder="What needs doing?" maxlength="140" />
+    <div class="composer-row">
+      <label class="rush-check">
+        <input type="checkbox" id="rushInput" />
+        urgent
+      </label>
+      <input type="date" id="dueDateInput" />
+      <input type="time" id="dueTimeInput" />
+      <button class="pin-btn" id="pinBtn">Pin it</button>
+    </div>
+  </div>
+
+  <div class="filters">
+    <button class="filter-tab active" data-filter="open">Open</button>
+    <button class="filter-tab" data-filter="all">All</button>
+    <button class="filter-tab" data-filter="done">Done</button>
+  </div>
+
+  <div class="board" id="noteBoard"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
